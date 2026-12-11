@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/denis/Projects/KiCad/HeatingTable/Power/Power.kicad_sch")
-		(date "2026-11-18T15:59:37")
+		(date "2026-11-22T10:45:27")
 		(tool "Eeschema 10.0.8-10.0.8~ubuntu26.04.1")
 		(sheet
 			(number "1")
@@ -1296,7 +1296,7 @@
 				(names "/Signal/")
 				(tstamps "/3647e79f-33e4-4ceb-84e3-263883116475/")
 			)
-			(tstamps "cfec77c1-4b7d-4862-b9f4-d9461c988e0c" "5d6f1959-c1b8-4e4e-bd98-1abdd0455d49"
+			(tstamps "5d6f1959-c1b8-4e4e-bd98-1abdd0455d49" "cfec77c1-4b7d-4862-b9f4-d9461c988e0c"
 				"2610ad90-8a11-421c-96c1-b80cacf6dee2" "ab89d52f-3236-4bdd-85f8-004ab17d20c9"
 				"cc5f57f8-3118-415b-a1ad-433127402849" "a0870025-f8d4-4944-b8ed-26bf1a61f0a8"
 				"1028f87e-a84f-4672-9e0a-ec4dcfc1d176"

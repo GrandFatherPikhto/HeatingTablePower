@@ -3,3 +3,25 @@
 (rule "Expose_POWER_220V_Tracks"
    (constraint bridged_mask)
    (condition "A.NetName == '*/220V*' && A.Type == 'Track'"))
+
+# Power board isolation rules (proposed 22.11.2026). 230 V AC mains.
+# Mains to the low-voltage side (+5P / GND / signals, which reach the controller): reinforced insulation,
+# IEC 60664-1 at 250 V, PD2 -> 5 mm creepage. This one protects people.
+(rule "mains to low voltage"
+  (condition "((A.NetName == '/220V' || A.NetName == 'Net-(Q?-G)' || A.NetName == 'Net-(R9-Pad2)' || A.NetName == 'Net-(R12-Pad2)') || A.NetName == '/220V_COMMON' || (A.NetName == '/Channel 1/220V_UP' || A.NetName == '/Channel 1/UP_ARM' || A.NetName == 'Net-(C7-Pad1)') || (A.NetName == '/Channel 2/220V_UP' || A.NetName == '/Channel 2/UP_ARM' || A.NetName == 'Net-(C8-Pad1)') || A.NetName == 'unconnected-(U?-NC-Pad5)') && !((B.NetName == '/220V' || B.NetName == 'Net-(Q?-G)' || B.NetName == 'Net-(R9-Pad2)' || B.NetName == 'Net-(R12-Pad2)') || B.NetName == '/220V_COMMON' || (B.NetName == '/Channel 1/220V_UP' || B.NetName == '/Channel 1/UP_ARM' || B.NetName == 'Net-(C7-Pad1)') || (B.NetName == '/Channel 2/220V_UP' || B.NetName == '/Channel 2/UP_ARM' || B.NetName == 'Net-(C8-Pad1)') || B.NetName == 'unconnected-(U?-NC-Pad5)') && B.NetName != ''")
+  (constraint clearance (min 5mm)))
+
+# Between mains conductors of different potential (line, neutral, each heater output), 230 V AC.
+# The board is CONFORMALLY COATED (Denis, 22.11): IPC-2221B B4 151-300 V -> 0.4 mm; 0.5 mm keeps
+# everything at least as far apart as the BTA12's own TO-220 pins (0.64 mm). Uncoated this would be 1.25 mm.
+(rule "mains to mains"
+  (condition "((A.NetName == '/220V' || A.NetName == 'Net-(Q?-G)' || A.NetName == 'Net-(R9-Pad2)' || A.NetName == 'Net-(R12-Pad2)') && (B.NetName == '/220V_COMMON' || (B.NetName == '/Channel 1/220V_UP' || B.NetName == '/Channel 1/UP_ARM' || B.NetName == 'Net-(C7-Pad1)') || (B.NetName == '/Channel 2/220V_UP' || B.NetName == '/Channel 2/UP_ARM' || B.NetName == 'Net-(C8-Pad1)'))) || (A.NetName == '/220V_COMMON' && ((B.NetName == '/Channel 1/220V_UP' || B.NetName == '/Channel 1/UP_ARM' || B.NetName == 'Net-(C7-Pad1)') || (B.NetName == '/Channel 2/220V_UP' || B.NetName == '/Channel 2/UP_ARM' || B.NetName == 'Net-(C8-Pad1)'))) || ((A.NetName == '/Channel 1/220V_UP' || A.NetName == '/Channel 1/UP_ARM' || A.NetName == 'Net-(C7-Pad1)') && (B.NetName == '/Channel 2/220V_UP' || B.NetName == '/Channel 2/UP_ARM' || B.NetName == 'Net-(C8-Pad1)'))")
+  (constraint clearance (min 0.5mm)))
+
+# The parts themselves: TO-220 pins at 2.54 mm pitch, the 5.08 mm terminal blocks.
+(rule "triac own pins"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('Q1') && B.memberOfFootprint('Q1')) || (A.memberOfFootprint('Q2') && B.memberOfFootprint('Q2')))")
+  (constraint clearance (min 0.6mm)))
+(rule "terminal block own pins"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('J1') && B.memberOfFootprint('J1')) || (A.memberOfFootprint('J6') && B.memberOfFootprint('J6')) || (A.memberOfFootprint('J7') && B.memberOfFootprint('J7')))")
+  (constraint clearance (min 2.4mm)))
