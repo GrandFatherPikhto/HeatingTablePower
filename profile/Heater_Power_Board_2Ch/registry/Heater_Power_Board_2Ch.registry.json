@@ -1,0 +1,115 @@
+{
+  "schema_version": 3,
+  "name:34412ddd-6b0c-4cc4-ac8a-1f22d883d920|d870c569-c57f-4650-ba52-ff2d49a01d31|__spoke__|0": {
+    "uuid": "837cab8e-bb17-4404-8aa6-9d517f056ea0",
+    "x_mm": 99.7075,
+    "y_mm": 78.0,
+    "net": "+5P",
+    "drill_mm": 0.4,
+    "diameter_mm": 0.8
+  },
+  "name:34412ddd-6b0c-4cc4-ac8a-1f22d883d920|d870c569-c57f-4650-ba52-ff2d49a01d31|__spoke__|1": {
+    "uuid": "469b21fa-88ef-4bfc-9a47-9b8c74da0c0e",
+    "x_mm": 96.0925,
+    "y_mm": 73.72,
+    "net": "GND",
+    "drill_mm": 0.4,
+    "diameter_mm": 0.8
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|0": {
+    "uuid": "0514a02c-1682-42d0-a1a6-44e930368403",
+    "x_mm": 146.761593,
+    "y_mm": 115.621143,
+    "net": "+5P",
+    "drill_mm": 0.4,
+    "diameter_mm": 0.8
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|0": {
+    "uuid": "ceb5ca94-80a3-401e-80a0-e732fdd793fc",
+    "x_mm": 126.761593,
+    "y_mm": 115.621143,
+    "net": "+5P",
+    "drill_mm": 0.4,
+    "diameter_mm": 0.8
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|0": {
+    "uuid": "ec375f6c-c47c-46fd-9f43-c14859c30487",
+    "x_mm": 92.1,
+    "y_mm": 102.0,
+    "net": "GND",
+    "drill_mm": 0.3,
+    "diameter_mm": 0.6
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|1": {
+    "uuid": "cf491a58-8c51-4d46-808a-6898c11a4ddd",
+    "x_mm": 94.1,
+    "y_mm": 106.04,
+    "net": "GND",
+    "drill_mm": 0.4,
+    "diameter_mm": 0.8
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|2": {
+    "uuid": "fbf4665d-402e-43e7-859b-d27f95c4e8be",
+    "x_mm": 99.05,
+    "y_mm": 92.0825,
+    "net": "GND",
+    "drill_mm": 0.4,
+    "diameter_mm": 0.8
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|3": {
+    "uuid": "e13109f3-05d9-4ef5-a692-f9a4d3e4e4ad",
+    "x_mm": 96.45,
+    "y_mm": 91.4925,
+    "net": "GND",
+    "drill_mm": 0.4,
+    "diameter_mm": 0.8
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|4": {
+    "uuid": "d6dfa696-5ccc-459c-bd76-4c10f7bc42f9",
+    "x_mm": 101.05,
+    "y_mm": 103.27,
+    "net": "GND",
+    "drill_mm": 0.3,
+    "diameter_mm": 0.6
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|5": {
+    "uuid": "09ab52da-75dc-4e57-95ce-d24a99274b19",
+    "x_mm": 94.95,
+    "y_mm": 94.7175,
+    "net": "+5P",
+    "drill_mm": 0.4,
+    "diameter_mm": 0.8
+  },
+  "name:260aded0-a8ed-4da9-949a-13ecb8891626|3774bb25-dae0-4d8c-ae75-cc1b30f69ca2|__spoke__|0": {
+    "uuid": "968196f4-ff48-45a8-b542-c8c2b1606576",
+    "x_mm": 91.294999,
+    "y_mm": 91.85,
+    "net": "GND",
+    "drill_mm": 0.3,
+    "diameter_mm": 0.6
+  },
+  "name:d30528f9-7218-4541-a66e-0e95184affeb|3774bb25-dae0-4d8c-ae75-cc1b30f69ca2|__spoke__|0": {
+    "uuid": "061948b6-08d7-4885-a608-e1e2d2e85c88",
+    "x_mm": 91.294999,
+    "y_mm": 96.39,
+    "net": "GND",
+    "drill_mm": 0.3,
+    "diameter_mm": 0.6
+  },
+  "name:d0c76f0f-076d-4b93-9351-f2777ad7aa69|6dc6a7c0-748d-43c6-9ee7-9f733900626a|__spoke__|0": {
+    "uuid": "9376d8b5-217c-4784-ab71-f7f7770a6406",
+    "x_mm": 102.194819,
+    "y_mm": 103.213273,
+    "net": "GND",
+    "drill_mm": 0.3,
+    "diameter_mm": 0.6
+  },
+  "name:57dfa92c-ed31-4d7c-83ba-f49af43abd3a|6dc6a7c0-748d-43c6-9ee7-9f733900626a|__spoke__|0": {
+    "uuid": "5562b41d-01a6-4c69-a058-9502aef8bc65",
+    "x_mm": 104.263274,
+    "y_mm": 99.315181,
+    "net": "GND",
+    "drill_mm": 0.3,
+    "diameter_mm": 0.6
+  }
+}

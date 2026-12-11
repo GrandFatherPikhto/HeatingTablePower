@@ -842,7 +842,12 @@
       "Channel 2"
     ]
   ],
-  "text_variables": {},
+  "text_variables": {
+    "AUTHOR": "GrandfatherPikhto",
+    "DATE": "Dec 11 2027",
+    "PRODUCT": "Heating Table Power Board",
+    "VERSION": "0.99.0"
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0

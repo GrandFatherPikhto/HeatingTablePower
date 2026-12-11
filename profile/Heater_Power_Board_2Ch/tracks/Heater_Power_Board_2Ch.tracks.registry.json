@@ -1,0 +1,773 @@
+{
+  "schema_version": 3,
+  "name:34412ddd-6b0c-4cc4-ac8a-1f22d883d920|d870c569-c57f-4650-ba52-ff2d49a01d31|__spoke__|0": {
+    "uuid": "d3a4514f-45ec-47cb-8fb2-59ff75c53457",
+    "start_x_mm": 98.4475,
+    "start_y_mm": 78.0,
+    "end_x_mm": 98.4475,
+    "end_y_mm": 76.26,
+    "width_mm": 0.6,
+    "net": "+5P",
+    "layer": "F.Cu"
+  },
+  "name:34412ddd-6b0c-4cc4-ac8a-1f22d883d920|d870c569-c57f-4650-ba52-ff2d49a01d31|__spoke__|1": {
+    "uuid": "1d236d04-c76c-41ea-acd7-3fac32f42c99",
+    "start_x_mm": 85.0,
+    "start_y_mm": 80.5,
+    "end_x_mm": 90.69,
+    "end_y_mm": 80.5,
+    "width_mm": 0.6,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:34412ddd-6b0c-4cc4-ac8a-1f22d883d920|d870c569-c57f-4650-ba52-ff2d49a01d31|__spoke__|2": {
+    "uuid": "5f28dec0-8b85-453a-a3eb-1dc17d2459b9",
+    "start_x_mm": 95.7825,
+    "start_y_mm": 79.725,
+    "end_x_mm": 91.465,
+    "end_y_mm": 79.725,
+    "width_mm": 0.6,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:34412ddd-6b0c-4cc4-ac8a-1f22d883d920|d870c569-c57f-4650-ba52-ff2d49a01d31|__spoke__|3": {
+    "uuid": "3539eb7b-29eb-4387-82ff-1cfa07c65a3d",
+    "start_x_mm": 98.4475,
+    "start_y_mm": 79.135,
+    "end_x_mm": 96.3725,
+    "end_y_mm": 79.135,
+    "width_mm": 0.6,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:34412ddd-6b0c-4cc4-ac8a-1f22d883d920|d870c569-c57f-4650-ba52-ff2d49a01d31|__spoke__|4": {
+    "uuid": "ce7a9c69-a0b3-47f7-a4d1-8cd84e97a8f9",
+    "start_x_mm": 96.3725,
+    "start_y_mm": 79.135,
+    "end_x_mm": 95.7825,
+    "end_y_mm": 79.725,
+    "width_mm": 0.6,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:34412ddd-6b0c-4cc4-ac8a-1f22d883d920|d870c569-c57f-4650-ba52-ff2d49a01d31|__spoke__|5": {
+    "uuid": "287d9c2a-e458-4a16-a377-d840876390f0",
+    "start_x_mm": 99.6425,
+    "start_y_mm": 73.72,
+    "end_x_mm": 99.6425,
+    "end_y_mm": 76.26,
+    "width_mm": 0.254,
+    "net": "Net-(D3-A)",
+    "layer": "F.Cu"
+  },
+  "name:34412ddd-6b0c-4cc4-ac8a-1f22d883d920|d870c569-c57f-4650-ba52-ff2d49a01d31|__spoke__|6": {
+    "uuid": "1e499281-c9a4-4317-a534-f31d4379beac",
+    "start_x_mm": 97.5925,
+    "start_y_mm": 73.72,
+    "end_x_mm": 96.0925,
+    "end_y_mm": 73.72,
+    "width_mm": 0.254,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:34412ddd-6b0c-4cc4-ac8a-1f22d883d920|d870c569-c57f-4650-ba52-ff2d49a01d31|__spoke__|7": {
+    "uuid": "75c82d14-52f1-44b3-a8ca-0c6314a678c6",
+    "start_x_mm": 85.0,
+    "start_y_mm": 78.0,
+    "end_x_mm": 99.7075,
+    "end_y_mm": 78.0,
+    "width_mm": 0.6,
+    "net": "+5P",
+    "layer": "F.Cu"
+  },
+  "name:34412ddd-6b0c-4cc4-ac8a-1f22d883d920|d870c569-c57f-4650-ba52-ff2d49a01d31|__spoke__|8": {
+    "uuid": "3b984599-6c79-400e-8cc7-a5926c448600",
+    "start_x_mm": 90.69,
+    "start_y_mm": 80.5,
+    "end_x_mm": 91.19,
+    "end_y_mm": 80.0,
+    "width_mm": 0.6,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:34412ddd-6b0c-4cc4-ac8a-1f22d883d920|d870c569-c57f-4650-ba52-ff2d49a01d31|__spoke__|9": {
+    "uuid": "7d5ac9cc-9436-45de-b11d-1b2373b822b7",
+    "start_x_mm": 91.465,
+    "start_y_mm": 79.725,
+    "end_x_mm": 91.19,
+    "end_y_mm": 80.0,
+    "width_mm": 0.6,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|0": {
+    "uuid": "4dd51403-24a4-42ed-a904-0fa54b4ad8d7",
+    "start_x_mm": 137.701594,
+    "start_y_mm": 83.256143,
+    "end_x_mm": 142.021594,
+    "end_y_mm": 78.936143,
+    "width_mm": 2.0,
+    "net": "/220V",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|1": {
+    "uuid": "517f2057-85f8-46ba-927f-e7c10816639d",
+    "start_x_mm": 137.701594,
+    "start_y_mm": 83.256143,
+    "end_x_mm": 137.811594,
+    "end_y_mm": 83.256143,
+    "width_mm": 2.0,
+    "net": "/220V",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|2": {
+    "uuid": "3309b89c-f1a0-40d1-8822-e97beb448c2e",
+    "start_x_mm": 147.101594,
+    "start_y_mm": 64.506143,
+    "end_x_mm": 149.071593,
+    "end_y_mm": 66.476143,
+    "width_mm": 2.0,
+    "net": "/Channel 2/220V_UP",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|3": {
+    "uuid": "c7a1a855-958c-4e7e-87f4-ec06d528eae3",
+    "start_x_mm": 145.501594,
+    "start_y_mm": 73.256143,
+    "end_x_mm": 137.701594,
+    "end_y_mm": 73.256143,
+    "width_mm": 2.0,
+    "net": "Net-(C8-Pad1)",
+    "layer": "B.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|4": {
+    "uuid": "64fd4d06-9dc6-40b8-a1b1-f2e5fbd3ff76",
+    "start_x_mm": 145.461594,
+    "start_y_mm": 104.381144,
+    "end_x_mm": 145.461594,
+    "end_y_mm": 102.753644,
+    "width_mm": 0.5,
+    "net": "/Channel 2/UP_ARM",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|5": {
+    "uuid": "48608f16-2b7b-43db-ad7c-3dd448f6d740",
+    "start_x_mm": 148.001593,
+    "start_y_mm": 99.926144,
+    "end_x_mm": 152.641593,
+    "end_y_mm": 99.926144,
+    "width_mm": 1.0,
+    "net": "Net-(Q2-G)",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|6": {
+    "uuid": "a9af65d6-67fe-4322-9e86-5769e725c554",
+    "start_x_mm": 142.921595,
+    "start_y_mm": 99.926144,
+    "end_x_mm": 141.791595,
+    "end_y_mm": 99.926144,
+    "width_mm": 2.0,
+    "net": "/220V",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|7": {
+    "uuid": "e169a7ed-a86e-4ae0-b686-79e5df283f03",
+    "start_x_mm": 149.071593,
+    "start_y_mm": 66.476143,
+    "end_x_mm": 149.071593,
+    "end_y_mm": 89.966144,
+    "width_mm": 2.0,
+    "net": "/Channel 2/220V_UP",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|8": {
+    "uuid": "aa502e6f-944e-4997-a84f-2f85f5b0d87c",
+    "start_x_mm": 141.791595,
+    "start_y_mm": 99.926144,
+    "end_x_mm": 137.701594,
+    "end_y_mm": 95.836143,
+    "width_mm": 2.0,
+    "net": "/220V",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|9": {
+    "uuid": "d6aeeb1e-5d4e-49cd-a754-0b9655af2e44",
+    "start_x_mm": 142.021594,
+    "start_y_mm": 78.936143,
+    "end_x_mm": 142.021594,
+    "end_y_mm": 64.506143,
+    "width_mm": 2.0,
+    "net": "/220V_COMMON",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|10": {
+    "uuid": "342a3158-2349-4a5e-bb53-c038a5fa3ba9",
+    "start_x_mm": 149.071593,
+    "start_y_mm": 89.966144,
+    "end_x_mm": 145.461594,
+    "end_y_mm": 93.576143,
+    "width_mm": 2.0,
+    "net": "/Channel 2/220V_UP",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|11": {
+    "uuid": "1498ad9f-3d7d-43fa-9414-58ded06f0d22",
+    "start_x_mm": 145.461594,
+    "start_y_mm": 101.753644,
+    "end_x_mm": 145.461594,
+    "end_y_mm": 99.926144,
+    "width_mm": 0.5,
+    "net": "/Channel 2/220V_UP",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|12": {
+    "uuid": "00c3f425-64c0-4f19-81ea-25af88baf7c0",
+    "start_x_mm": 137.701594,
+    "start_y_mm": 95.836143,
+    "end_x_mm": 137.701594,
+    "end_y_mm": 83.256143,
+    "width_mm": 2.0,
+    "net": "/220V",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|13": {
+    "uuid": "30fdf4de-7789-44b7-a0d1-ad25c7814a46",
+    "start_x_mm": 145.461593,
+    "start_y_mm": 114.426143,
+    "end_x_mm": 145.461593,
+    "end_y_mm": 112.001141,
+    "width_mm": 0.3,
+    "net": "Net-(R11-Pad2)",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|14": {
+    "uuid": "d2e24875-c491-4a55-bf62-31e14386e163",
+    "start_x_mm": 145.461594,
+    "start_y_mm": 99.926144,
+    "end_x_mm": 145.461594,
+    "end_y_mm": 93.576143,
+    "width_mm": 2.0,
+    "net": "/Channel 2/220V_UP",
+    "layer": "F.Cu"
+  },
+  "name:a34ef7ce-b7cf-4122-a97f-339195026bb8|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|15": {
+    "uuid": "1ac406d9-c58d-4b6b-8569-356c50040691",
+    "start_x_mm": 145.461593,
+    "start_y_mm": 115.621143,
+    "end_x_mm": 146.761593,
+    "end_y_mm": 115.621143,
+    "width_mm": 0.3,
+    "net": "+5P",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|0": {
+    "uuid": "9a892523-548b-4fcf-b290-4329d47a5608",
+    "start_x_mm": 117.701594,
+    "start_y_mm": 83.256143,
+    "end_x_mm": 122.021594,
+    "end_y_mm": 78.936143,
+    "width_mm": 2.0,
+    "net": "/220V",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|1": {
+    "uuid": "e2896f68-1fdf-4bfe-85c2-a3c4a23e4098",
+    "start_x_mm": 117.701594,
+    "start_y_mm": 83.256143,
+    "end_x_mm": 117.811594,
+    "end_y_mm": 83.256143,
+    "width_mm": 2.0,
+    "net": "/220V",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|2": {
+    "uuid": "a17b1821-5d0c-45c3-aacd-90ba242ddf0f",
+    "start_x_mm": 127.101594,
+    "start_y_mm": 64.506143,
+    "end_x_mm": 129.071593,
+    "end_y_mm": 66.476143,
+    "width_mm": 2.0,
+    "net": "/Channel 1/220V_UP",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|3": {
+    "uuid": "7a622741-9bac-402b-8e3b-0e514100a293",
+    "start_x_mm": 125.501594,
+    "start_y_mm": 73.256143,
+    "end_x_mm": 117.701594,
+    "end_y_mm": 73.256143,
+    "width_mm": 2.0,
+    "net": "Net-(C7-Pad1)",
+    "layer": "B.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|4": {
+    "uuid": "ea548e8e-dfd0-4ce5-bf75-401322490206",
+    "start_x_mm": 125.461594,
+    "start_y_mm": 104.381144,
+    "end_x_mm": 125.461594,
+    "end_y_mm": 102.753644,
+    "width_mm": 0.5,
+    "net": "/Channel 1/UP_ARM",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|5": {
+    "uuid": "bf629bea-db56-4f6b-b707-558eb556e4a6",
+    "start_x_mm": 128.001593,
+    "start_y_mm": 99.926144,
+    "end_x_mm": 132.641593,
+    "end_y_mm": 99.926144,
+    "width_mm": 1.0,
+    "net": "Net-(Q1-G)",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|6": {
+    "uuid": "c766960f-5de6-48d1-9878-7f184ef13dfd",
+    "start_x_mm": 122.921595,
+    "start_y_mm": 99.926144,
+    "end_x_mm": 121.791595,
+    "end_y_mm": 99.926144,
+    "width_mm": 2.0,
+    "net": "/220V",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|7": {
+    "uuid": "a1aa60c4-4ff1-4c24-abab-7ca8261ee4f7",
+    "start_x_mm": 129.071593,
+    "start_y_mm": 66.476143,
+    "end_x_mm": 129.071593,
+    "end_y_mm": 89.966144,
+    "width_mm": 2.0,
+    "net": "/Channel 1/220V_UP",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|8": {
+    "uuid": "0eebd382-339a-4b81-97a0-77b8e5158a18",
+    "start_x_mm": 121.791595,
+    "start_y_mm": 99.926144,
+    "end_x_mm": 117.701594,
+    "end_y_mm": 95.836143,
+    "width_mm": 2.0,
+    "net": "/220V",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|9": {
+    "uuid": "30e78a44-d96f-4175-a748-f69b0da63cd8",
+    "start_x_mm": 122.021594,
+    "start_y_mm": 78.936143,
+    "end_x_mm": 122.021594,
+    "end_y_mm": 64.506143,
+    "width_mm": 2.0,
+    "net": "/220V_COMMON",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|10": {
+    "uuid": "c9371034-5f4e-4cf7-a342-630d24bb6927",
+    "start_x_mm": 129.071593,
+    "start_y_mm": 89.966144,
+    "end_x_mm": 125.461594,
+    "end_y_mm": 93.576143,
+    "width_mm": 2.0,
+    "net": "/Channel 1/220V_UP",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|11": {
+    "uuid": "74c222c0-21c3-4741-b345-74dd25ca30d3",
+    "start_x_mm": 125.461594,
+    "start_y_mm": 101.753644,
+    "end_x_mm": 125.461594,
+    "end_y_mm": 99.926144,
+    "width_mm": 0.5,
+    "net": "/Channel 1/220V_UP",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|12": {
+    "uuid": "e54c4f71-ad2c-42ba-b724-f1d77a4f2f4b",
+    "start_x_mm": 117.701594,
+    "start_y_mm": 95.836143,
+    "end_x_mm": 117.701594,
+    "end_y_mm": 83.256143,
+    "width_mm": 2.0,
+    "net": "/220V",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|13": {
+    "uuid": "64f483da-4c17-4539-adfd-9ef7b5c60d93",
+    "start_x_mm": 125.461593,
+    "start_y_mm": 114.426143,
+    "end_x_mm": 125.461593,
+    "end_y_mm": 112.001141,
+    "width_mm": 0.3,
+    "net": "Net-(R8-Pad2)",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|14": {
+    "uuid": "ab37cfe2-25e6-4bbc-9efb-c217fe056892",
+    "start_x_mm": 125.461594,
+    "start_y_mm": 99.926144,
+    "end_x_mm": 125.461594,
+    "end_y_mm": 93.576143,
+    "width_mm": 2.0,
+    "net": "/Channel 1/220V_UP",
+    "layer": "F.Cu"
+  },
+  "name:613c02fe-fc63-4a0d-bc7a-e583891f832f|1dab4220-da0a-4ace-b638-a81835e8d897|__spoke__|15": {
+    "uuid": "fdeab5f5-f439-4a01-a052-58b89b9b9a9c",
+    "start_x_mm": 125.461593,
+    "start_y_mm": 115.621143,
+    "end_x_mm": 126.761593,
+    "end_y_mm": 115.621143,
+    "width_mm": 0.3,
+    "net": "+5P",
+    "layer": "F.Cu"
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|0": {
+    "uuid": "7002fc15-3ad3-4f97-8e64-59567b37aed2",
+    "start_x_mm": 94.1,
+    "start_y_mm": 104.54,
+    "end_x_mm": 94.1,
+    "end_y_mm": 106.04,
+    "width_mm": 0.6,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|1": {
+    "uuid": "aa022b87-b44f-4e92-a9ac-374fa9a32d64",
+    "start_x_mm": 94.1,
+    "start_y_mm": 102.0,
+    "end_x_mm": 92.1,
+    "end_y_mm": 102.0,
+    "width_mm": 0.254,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|2": {
+    "uuid": "4823d97e-da75-4250-bc31-60a36c99b5f8",
+    "start_x_mm": 96.45,
+    "start_y_mm": 94.7175,
+    "end_x_mm": 94.95,
+    "end_y_mm": 94.7175,
+    "width_mm": 0.6,
+    "net": "+5P",
+    "layer": "F.Cu"
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|3": {
+    "uuid": "6a2bbcc0-b4b5-45d1-bd5e-85c22aa6cbf9",
+    "start_x_mm": 99.05,
+    "start_y_mm": 94.7175,
+    "end_x_mm": 96.45,
+    "end_y_mm": 94.7175,
+    "width_mm": 0.6,
+    "net": "+5P",
+    "layer": "F.Cu"
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|4": {
+    "uuid": "24b178c9-b3db-472f-849e-14ab4f91c331",
+    "start_x_mm": 99.05,
+    "start_y_mm": 96.92,
+    "end_x_mm": 99.05,
+    "end_y_mm": 94.7175,
+    "width_mm": 0.6,
+    "net": "+5P",
+    "layer": "F.Cu"
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|5": {
+    "uuid": "8daf4e54-9e69-48dc-81d9-ad649f4943ea",
+    "start_x_mm": 99.05,
+    "start_y_mm": 103.27,
+    "end_x_mm": 101.05,
+    "end_y_mm": 103.27,
+    "width_mm": 0.254,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|6": {
+    "uuid": "bf85a665-d91b-4d41-95c1-f5211f58f212",
+    "start_x_mm": 99.05,
+    "start_y_mm": 93.5825,
+    "end_x_mm": 99.05,
+    "end_y_mm": 92.0825,
+    "width_mm": 0.6,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|7": {
+    "uuid": "4e6e122b-3e20-4360-9165-10347ecd4ffb",
+    "start_x_mm": 96.45,
+    "start_y_mm": 92.9925,
+    "end_x_mm": 96.45,
+    "end_y_mm": 91.4925,
+    "width_mm": 0.6,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|8": {
+    "uuid": "6e1cbbdb-f1b4-4293-8f37-fcd9443f3c0f",
+    "start_x_mm": 94.1,
+    "start_y_mm": 98.19,
+    "end_x_mm": 99.05,
+    "end_y_mm": 98.19,
+    "width_mm": 0.254,
+    "net": "/HEATER_SIGNAL_01",
+    "layer": "F.Cu"
+  },
+  "name:4cc28eea-f3e8-4e24-b587-5c8ab734084e|49bb57af-88d4-414d-a604-e7049805ab23|__spoke__|9": {
+    "uuid": "a51e9f4e-037c-4de1-b5b7-98a0ddedf361",
+    "start_x_mm": 94.1,
+    "start_y_mm": 100.73,
+    "end_x_mm": 99.05,
+    "end_y_mm": 100.73,
+    "width_mm": 0.254,
+    "net": "/HEATER_SIGNAL_02",
+    "layer": "F.Cu"
+  },
+  "name:260aded0-a8ed-4da9-949a-13ecb8891626|3774bb25-dae0-4d8c-ae75-cc1b30f69ca2|__spoke__|0": {
+    "uuid": "1d25dfee-07ec-44de-a5d8-1b000e733a3a",
+    "start_x_mm": 91.294999,
+    "start_y_mm": 93.35,
+    "end_x_mm": 91.294999,
+    "end_y_mm": 91.85,
+    "width_mm": 0.254,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:260aded0-a8ed-4da9-949a-13ecb8891626|3774bb25-dae0-4d8c-ae75-cc1b30f69ca2|__spoke__|1": {
+    "uuid": "e34f8a1f-7cd6-48d3-86c6-e1e419cbaead",
+    "start_x_mm": 90.099999,
+    "start_y_mm": 95.18,
+    "end_x_mm": 90.099999,
+    "end_y_mm": 93.35,
+    "width_mm": 0.254,
+    "net": "/Signal/HEATER_IN_01",
+    "layer": "F.Cu"
+  },
+  "name:d30528f9-7218-4541-a66e-0e95184affeb|3774bb25-dae0-4d8c-ae75-cc1b30f69ca2|__spoke__|0": {
+    "uuid": "ee154bd9-20c2-474a-9e71-b4c80c5074fc",
+    "start_x_mm": 91.294999,
+    "start_y_mm": 97.89,
+    "end_x_mm": 91.294999,
+    "end_y_mm": 96.39,
+    "width_mm": 0.254,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:d30528f9-7218-4541-a66e-0e95184affeb|3774bb25-dae0-4d8c-ae75-cc1b30f69ca2|__spoke__|1": {
+    "uuid": "4fe3a7bb-878b-4735-8e99-64ed2a55ca8d",
+    "start_x_mm": 90.099999,
+    "start_y_mm": 99.72,
+    "end_x_mm": 90.099999,
+    "end_y_mm": 97.89,
+    "width_mm": 0.254,
+    "net": "/Signal/HEATER_IN_02",
+    "layer": "F.Cu"
+  },
+  "name:d0c76f0f-076d-4b93-9351-f2777ad7aa69|6dc6a7c0-748d-43c6-9ee7-9f733900626a|__spoke__|0": {
+    "uuid": "fe860886-6db4-45e8-834d-96ff6e361907",
+    "start_x_mm": 102.194819,
+    "start_y_mm": 104.713275,
+    "end_x_mm": 102.194819,
+    "end_y_mm": 103.213273,
+    "width_mm": 0.5,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:d0c76f0f-076d-4b93-9351-f2777ad7aa69|6dc6a7c0-748d-43c6-9ee7-9f733900626a|__spoke__|1": {
+    "uuid": "160ef1b5-3ff3-4eca-b546-3a5d3e523f58",
+    "start_x_mm": 104.244817,
+    "start_y_mm": 104.713275,
+    "end_x_mm": 104.244818,
+    "end_y_mm": 102.003274,
+    "width_mm": 0.5,
+    "net": "Net-(D1-A)",
+    "layer": "F.Cu"
+  },
+  "name:57dfa92c-ed31-4d7c-83ba-f49af43abd3a|6dc6a7c0-748d-43c6-9ee7-9f733900626a|__spoke__|0": {
+    "uuid": "e55f9468-ae4f-48d2-b2ef-c40ffa6d2ab0",
+    "start_x_mm": 105.763275,
+    "start_y_mm": 99.315181,
+    "end_x_mm": 104.263274,
+    "end_y_mm": 99.315181,
+    "width_mm": 0.5,
+    "net": "GND",
+    "layer": "F.Cu"
+  },
+  "name:57dfa92c-ed31-4d7c-83ba-f49af43abd3a|6dc6a7c0-748d-43c6-9ee7-9f733900626a|__spoke__|1": {
+    "uuid": "831266a7-3ee9-4545-9b73-2bb03cea7eb8",
+    "start_x_mm": 105.763275,
+    "start_y_mm": 97.265182,
+    "end_x_mm": 103.053274,
+    "end_y_mm": 97.265182,
+    "width_mm": 0.5,
+    "net": "Net-(D2-A)",
+    "layer": "F.Cu"
+  },
+  "net:9fd10372-d2d4-476c-96e9-59f23f9faeb5|9fd10372-d2d4-476c-96e9-59f23f9faeb5|__spoke__|0": {
+    "uuid": "08357ce8-9e1b-4bb6-b6eb-59725a9430c9",
+    "start_x_mm": 84.999999,
+    "start_y_mm": 104.5,
+    "end_x_mm": 87.429999,
+    "end_y_mm": 104.5,
+    "width_mm": 0.254,
+    "net": "/Signal/HEATER_IN_02",
+    "layer": "F.Cu"
+  },
+  "net:9fd10372-d2d4-476c-96e9-59f23f9faeb5|9fd10372-d2d4-476c-96e9-59f23f9faeb5|__spoke__|1": {
+    "uuid": "49165e3e-6a51-434e-8e11-3b8af680b7b0",
+    "start_x_mm": 87.429999,
+    "start_y_mm": 104.5,
+    "end_x_mm": 90.099999,
+    "end_y_mm": 101.83,
+    "width_mm": 0.254,
+    "net": "/Signal/HEATER_IN_02",
+    "layer": "F.Cu"
+  },
+  "net:9fd10372-d2d4-476c-96e9-59f23f9faeb5|9fd10372-d2d4-476c-96e9-59f23f9faeb5|__spoke__|2": {
+    "uuid": "2817578a-6639-4559-85a8-2b9bef7e0f7a",
+    "start_x_mm": 90.099999,
+    "start_y_mm": 101.83,
+    "end_x_mm": 90.099999,
+    "end_y_mm": 99.72,
+    "width_mm": 0.254,
+    "net": "/Signal/HEATER_IN_02",
+    "layer": "F.Cu"
+  },
+  "net:5e6f53cf-846a-4f95-9faf-297960beddf8|5e6f53cf-846a-4f95-9faf-297960beddf8|__spoke__|0": {
+    "uuid": "cf67e089-6b15-4289-812e-a1d3b8287cfa",
+    "start_x_mm": 101.629774,
+    "start_y_mm": 98.460182,
+    "end_x_mm": 103.053274,
+    "end_y_mm": 98.460182,
+    "width_mm": 0.254,
+    "net": "/Signal/HEATER_LED_01",
+    "layer": "F.Cu"
+  },
+  "net:5e6f53cf-846a-4f95-9faf-297960beddf8|5e6f53cf-846a-4f95-9faf-297960beddf8|__spoke__|1": {
+    "uuid": "64e9b939-9e44-49c9-a483-5bd5b66aa211",
+    "start_x_mm": 99.049974,
+    "start_y_mm": 99.459982,
+    "end_x_mm": 100.629974,
+    "end_y_mm": 99.459982,
+    "width_mm": 0.254,
+    "net": "/Signal/HEATER_LED_01",
+    "layer": "F.Cu"
+  },
+  "net:5e6f53cf-846a-4f95-9faf-297960beddf8|5e6f53cf-846a-4f95-9faf-297960beddf8|__spoke__|2": {
+    "uuid": "44d2829e-1827-46d9-8527-2859d1717d2d",
+    "start_x_mm": 100.629974,
+    "start_y_mm": 99.459982,
+    "end_x_mm": 101.629774,
+    "end_y_mm": 98.460182,
+    "width_mm": 0.254,
+    "net": "/Signal/HEATER_LED_01",
+    "layer": "F.Cu"
+  },
+  "net:c2f97ef6-373a-4b4c-84b5-2076d3848d87|c2f97ef6-373a-4b4c-84b5-2076d3848d87|__spoke__|0": {
+    "uuid": "34397e06-642f-4f2e-a073-4b8b93708bcb",
+    "start_x_mm": 88.839999,
+    "start_y_mm": 98.55,
+    "end_x_mm": 88.839999,
+    "end_y_mm": 96.44,
+    "width_mm": 0.254,
+    "net": "/Signal/HEATER_IN_01",
+    "layer": "F.Cu"
+  },
+  "net:c2f97ef6-373a-4b4c-84b5-2076d3848d87|c2f97ef6-373a-4b4c-84b5-2076d3848d87|__spoke__|1": {
+    "uuid": "b5e8791e-6e58-4c45-9955-57bb8f3365da",
+    "start_x_mm": 87.889999,
+    "start_y_mm": 99.5,
+    "end_x_mm": 88.839999,
+    "end_y_mm": 98.55,
+    "width_mm": 0.254,
+    "net": "/Signal/HEATER_IN_01",
+    "layer": "F.Cu"
+  },
+  "net:c2f97ef6-373a-4b4c-84b5-2076d3848d87|c2f97ef6-373a-4b4c-84b5-2076d3848d87|__spoke__|2": {
+    "uuid": "ccfd38c6-4776-44bd-99c4-a1932f6b09fb",
+    "start_x_mm": 84.999999,
+    "start_y_mm": 99.5,
+    "end_x_mm": 87.889999,
+    "end_y_mm": 99.5,
+    "width_mm": 0.254,
+    "net": "/Signal/HEATER_IN_01",
+    "layer": "F.Cu"
+  },
+  "net:c2f97ef6-373a-4b4c-84b5-2076d3848d87|c2f97ef6-373a-4b4c-84b5-2076d3848d87|__spoke__|3": {
+    "uuid": "4a759cc0-b681-4421-a4f9-a904f377e677",
+    "start_x_mm": 88.839999,
+    "start_y_mm": 96.44,
+    "end_x_mm": 90.099999,
+    "end_y_mm": 95.18,
+    "width_mm": 0.254,
+    "net": "/Signal/HEATER_IN_01",
+    "layer": "F.Cu"
+  },
+  "net:9c5e1171-92c0-41e0-8aa8-3edc6b74c53d|9c5e1171-92c0-41e0-8aa8-3edc6b74c53d|__spoke__|0": {
+    "uuid": "a2b39e03-7fda-44ab-92f9-0ef884985017",
+    "start_x_mm": 92.479999,
+    "start_y_mm": 99.46,
+    "end_x_mm": 94.099999,
+    "end_y_mm": 99.46,
+    "width_mm": 0.254,
+    "net": "Net-(R4-Pad2)",
+    "layer": "F.Cu"
+  },
+  "net:9c5e1171-92c0-41e0-8aa8-3edc6b74c53d|9c5e1171-92c0-41e0-8aa8-3edc6b74c53d|__spoke__|1": {
+    "uuid": "c9fbe18d-01ba-4923-913b-82dbb9d76f38",
+    "start_x_mm": 91.294999,
+    "start_y_mm": 99.72,
+    "end_x_mm": 92.219999,
+    "end_y_mm": 99.72,
+    "width_mm": 0.254,
+    "net": "Net-(R4-Pad2)",
+    "layer": "F.Cu"
+  },
+  "net:9c5e1171-92c0-41e0-8aa8-3edc6b74c53d|9c5e1171-92c0-41e0-8aa8-3edc6b74c53d|__spoke__|2": {
+    "uuid": "83bf7ea5-2d4b-4749-a177-036efb2755a9",
+    "start_x_mm": 92.219999,
+    "start_y_mm": 99.72,
+    "end_x_mm": 92.479999,
+    "end_y_mm": 99.46,
+    "width_mm": 0.254,
+    "net": "Net-(R4-Pad2)",
+    "layer": "F.Cu"
+  },
+  "net:06d17465-5339-4b5d-948e-0ba1db683efa|06d17465-5339-4b5d-948e-0ba1db683efa|__spoke__|0": {
+    "uuid": "a9fc8473-2b5e-420d-a546-94e456790045",
+    "start_x_mm": 93.429999,
+    "start_y_mm": 95.18,
+    "end_x_mm": 94.099999,
+    "end_y_mm": 95.85,
+    "width_mm": 0.254,
+    "net": "Net-(R3-Pad2)",
+    "layer": "F.Cu"
+  },
+  "net:06d17465-5339-4b5d-948e-0ba1db683efa|06d17465-5339-4b5d-948e-0ba1db683efa|__spoke__|1": {
+    "uuid": "9cf3b08c-d926-4239-b25e-3381373dd142",
+    "start_x_mm": 91.294999,
+    "start_y_mm": 95.18,
+    "end_x_mm": 93.429999,
+    "end_y_mm": 95.18,
+    "width_mm": 0.254,
+    "net": "Net-(R3-Pad2)",
+    "layer": "F.Cu"
+  },
+  "net:06d17465-5339-4b5d-948e-0ba1db683efa|06d17465-5339-4b5d-948e-0ba1db683efa|__spoke__|2": {
+    "uuid": "da017b6d-a3c3-452d-872e-5eacd6eab68a",
+    "start_x_mm": 94.099999,
+    "start_y_mm": 95.85,
+    "end_x_mm": 94.099999,
+    "end_y_mm": 96.92,
+    "width_mm": 0.254,
+    "net": "Net-(R3-Pad2)",
+    "layer": "F.Cu"
+  },
+  "net:2ebd1f66-f8d2-4cb6-8ef1-818d9bc40ce3|2ebd1f66-f8d2-4cb6-8ef1-818d9bc40ce3|__spoke__|0": {
+    "uuid": "76d9dba1-ce13-4b69-9b0d-0e875ecbddf1",
+    "start_x_mm": 99.050017,
+    "start_y_mm": 101.999974,
+    "end_x_mm": 103.046517,
+    "end_y_mm": 101.999974,
+    "width_mm": 0.254,
+    "net": "/Signal/HEATER_LED_02",
+    "layer": "F.Cu"
+  }
+}
